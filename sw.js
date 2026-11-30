@@ -1,5 +1,5 @@
 /* دليل التقنية للجميع: يعمل بدون إنترنت بعد أول فتح */
-var CACHE = "dalil-v1";
+var CACHE = "dalil-v3";
 var CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", function (e) {
